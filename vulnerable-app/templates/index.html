@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SecureBank - Login</title>
+    <style>
+        body { font-family: Arial; max-width: 400px; margin: 50px auto; }
+        .container { padding: 20px; border: 1px solid #ccc; border-radius: 5px; }
+        input, button { width: 100%; padding: 10px; margin: 5px 0; }
+        .vuln-info { background: #ffe6e6; padding: 10px; margin: 10px 0; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>SecureBank Login</h2>
+        <div class="vuln-info">
+            <strong>Vulnerabilities in this app:</strong>
+            <ul>
+                <li>SQL Injection (Login)</li>
+                <li>Command Injection (Account view)</li>
+                <li>Reflected XSS (Search)</li>
+            </ul>
+        </div>
+        
+        <form action="/login" method="POST">
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+        
+        <hr>
+        <h4>Test Credentials:</h4>
+        <p><strong>admin / admin123</strong> (valid login)</p>
+        <p><strong>any' OR '1'='1 / anything</strong> (SQL injection)</p>
+        
+        <hr>
+        <p><a href="/search?q=<script>alert('XSS')</script>">Test XSS Vulnerability</a></p>
+        <p><a href="/logs">View Security Logs</a></p>
+    </div>
+</body>
+</html>

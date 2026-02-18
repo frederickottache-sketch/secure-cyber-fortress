@@ -1,0 +1,7 @@
+/var/log/bootstrap.log
+/var/log/apt/term.log
+/var/log/apt/history.log
+/var/log/alternatives.log
+/var/log/dpkg.log
+/usr/share/doc/python3.13/pybench.log
+/evidence/securebank.log

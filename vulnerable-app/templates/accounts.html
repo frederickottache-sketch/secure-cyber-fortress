@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SecureBank - Accounts</title>
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 50px auto; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        .command-result { background: #f0f0f0; padding: 10px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h2>Welcome, {{ user }}!</h2>
+    <p>Your Accounts:</p>
+    
+    <table>
+        <tr>
+            <th>Account ID</th>
+            <th>Type</th>
+            <th>Balance</th>
+        </tr>
+        {% for account in accounts %}
+        <tr>
+            <td>{{ account.id }}</td>
+            <td>{{ account.type }}</td>
+            <td>{{ account.balance }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    
+    <div class="command-result">
+        <strong>Command Execution Result:</strong><br>
+        <pre>{{ command_result }}</pre>
+    </div>
+    
+    <hr>
+    <h3>Test Command Injection:</h3>
+    <p>Try: <a href="/accounts?id=1; ls -la">/accounts?id=1; ls -la</a></p>
+    
+    <hr>
+    <h3>Make a Transfer:</h3>
+    <form action="/transfer" method="POST">
+        Amount: <input type="text" name="amount" value="100"><br>
+        To Account: <input type="text" name="to_account" value="456789"><br>
+        <button type="submit">Transfer</button>
+    </form>
+    
+    <p><a href="/">Logout</a></p>
+</body>
+</html>

@@ -1,0 +1,35 @@
+2026-02-10 14:34:08,856 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.4:5000
+2026-02-10 14:34:08,856 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-10 14:34:08,857 - INFO -  * Restarting with stat
+2026-02-10 14:34:13,975 - WARNING -  * Debugger is active!
+2026-02-10 14:34:14,094 - INFO -  * Debugger PIN: 774-414-937
+2026-02-10 14:34:47,626 - INFO - 172.18.0.1 - - [10/Feb/2026 14:34:47] "GET / HTTP/1.1" 200 -
+2026-02-10 14:34:48,677 - INFO - LOGIN_ATTEMPT username=test ip=172.18.0.1
+2026-02-10 14:34:51,124 - ERROR - LOGIN_ERROR: 2003 (HY000): Can't connect to MySQL server on 'mysql:3306' (111)
+2026-02-10 14:34:51,124 - INFO - 172.18.0.1 - - [10/Feb/2026 14:34:51] "POST /login HTTP/1.1" 200 -
+2026-02-10 14:35:39,201 - INFO - 172.18.0.1 - - [10/Feb/2026 14:35:39] "GET / HTTP/1.1" 200 -
+2026-02-10 14:35:40,345 - INFO - 172.18.0.1 - - [10/Feb/2026 14:35:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-10 14:36:23,500 - INFO - LOGIN_ATTEMPT username=admin ip=172.18.0.1
+2026-02-10 14:36:26,624 - WARNING - LOGIN_FAILED username=admin
+2026-02-10 14:36:26,655 - INFO - 172.18.0.1 - - [10/Feb/2026 14:36:26] "POST /login HTTP/1.1" 200 -
+2026-02-10 14:36:27,682 - INFO - 172.18.0.1 - - [10/Feb/2026 14:36:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-10 14:36:31,350 - INFO - 172.18.0.1 - - [10/Feb/2026 14:36:31] "GET / HTTP/1.1" 200 -
+2026-02-10 14:36:46,378 - INFO - LOGIN_ATTEMPT username=admin ip=172.18.0.1
+2026-02-10 14:36:47,023 - INFO - LOGIN_SUCCESS username=admin
+2026-02-10 14:36:47,112 - INFO - 172.18.0.1 - - [10/Feb/2026 14:36:47] "POST /login HTTP/1.1" 200 -
+2026-02-10 14:36:48,625 - INFO - 172.18.0.1 - - [10/Feb/2026 14:36:48] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-10 14:49:25,806 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.4:5000
+2026-02-10 14:49:25,808 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-10 14:49:25,810 - INFO -  * Restarting with stat
+2026-02-10 14:49:26,254 - WARNING -  * Debugger is active!
+2026-02-10 14:49:26,284 - INFO -  * Debugger PIN: 177-138-555
+2026-02-10 14:49:58,576 - INFO - 172.18.0.1 - - [10/Feb/2026 14:49:58] "GET / HTTP/1.1" 200 -
+2026-02-10 14:49:58,677 - INFO - LOGIN_ATTEMPT username=test ip=172.18.0.1
+2026-02-10 14:50:00,894 - WARNING - LOGIN_FAILED username=test
+2026-02-10 14:50:00,898 - INFO - 172.18.0.1 - - [10/Feb/2026 14:50:00] "POST /login HTTP/1.1" 200 -

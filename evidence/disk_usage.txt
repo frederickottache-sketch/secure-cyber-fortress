@@ -1,0 +1,6 @@
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          79G   22G   53G  30% /
+tmpfs            64M     0   64M   0% /dev
+shm              64M     0   64M   0% /dev/shm
+/dev/sda1        79G   22G   53G  30% /scripts
+tmpfs           198M  1.5M  196M   1% /run/docker.sock
